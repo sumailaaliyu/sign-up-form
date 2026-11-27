@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Intro Sign Up Form</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="intro">
+            <h1>Learn to code by watching others</h1>
+
+            <p>
+                See how experienced developers solve problems
+                in real-time. Watching scripted tutorials is great,
+                but understanding how developers think is invaluable.
+            </p>
+        </section>
+
+        <section class="signup-section">
+
+            <div class="offer">
+                <strong>Try it free 7 days</strong>
+                then $20/mo. thereafter
+            </div>
+
+            <form id="signupForm" novalidate>
+
+                <div class="input-group">
+                    <input type="text" id="firstName"
+                        placeholder="First Name">
+                    <span class="error-icon">!</span>
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="input-group">
+                    <input type="text" id="lastName"
+                        placeholder="Last Name">
+                    <span class="error-icon">!</span>
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" id="email"
+                        placeholder="Email Address">
+                    <span class="error-icon">!</span>
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" id="password"
+                        placeholder="Password">
+                    <span class="error-icon">!</span>
+                    <small class="error-message"></small>
+                </div>
+
+                <button type="submit">
+                    CLAIM YOUR FREE TRIAL
+                </button>
+
+                <p class="terms">
+                    By clicking the button, you are agreeing to our
+                    <strong>Terms and Services</strong>
+                </p>
+
+            </form>
+
+            <div id="successMessage" class="success-message" hidden>
+                <div class="success-icon">✓</div>
+
+                <h2 id="welcomeName"></h2>
+
+                <p>You've claimed your free trial!</p>
+
+                <p class="success-description">
+                    Welcome aboard! Your registration was successful.
+                </p>
+
+                <button type="button" id="backButton">
+                    BACK TO FORM
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
